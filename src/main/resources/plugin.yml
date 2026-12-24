@@ -1,0 +1,22 @@
+name: BlockRush
+version: release
+main: me.yousafwitherboss.blockrush.BlockRush
+api-version: '1.21'
+author: yousafwitherboss
+description: Stand on the right block before the floor drops
+commands:
+  blockwand:
+    description: Get the wand to select the floor or the out area
+    usage: /blockwand [floor|out]
+    permission: blockrush.host
+  blockevent:
+    description: Join or run the event
+    usage: /blockevent <join|leave>
+    aliases: [be, blockrush]
+permissions:
+  blockrush.host:
+    description: Set up and run the event
+    default: op
+  blockrush.play:
+    description: Join the event
+    default: true

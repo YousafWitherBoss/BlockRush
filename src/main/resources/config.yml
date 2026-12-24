@@ -1,0 +1,91 @@
+blocks:
+  - GOLD_BLOCK
+  - EMERALD_BLOCK
+  - ALL_WOOL
+  - ALL_CONCRETE
+
+stages:
+  easy:
+    from-round: 1
+    seconds: 5
+    drop-seconds: 3
+    blocks: 15
+    group: 5
+    lookalikes: false
+  medium:
+    from-round: 6
+    seconds: 4
+    drop-seconds: 3
+    blocks: 17
+    group: 4
+    lookalikes: false
+  hard:
+    from-round: 11
+    seconds: 3
+    drop-seconds: 2.5
+    blocks: 20
+    group: 3
+    lookalikes: true
+  insane:
+    from-round: 16
+    seconds: 2
+    drop-seconds: 2.5
+    blocks: 20
+    group: 2
+    lookalikes: true
+
+min-players: 2
+countdown: 10
+
+fall-seconds: 2.5
+
+max-replays: 3
+
+win-commands: []
+
+performance:
+  blocks-per-tick: 2000
+  teleports-per-tick: 5
+  max-floor-blocks: 40000
+
+messages:
+  prefix: "<gold><bold>BlockRush</bold></gold> <dark_gray>»</dark_gray> "
+  wand: "<gray>Left click the first corner, right click the second. This wand sets the <white><type></white>."
+  corner: "<gray>Corner <white><number></white> set at <white><pos></white>."
+  floor-saved: "<green>Floor saved, <width> x <length>."
+  out-saved: "<green>Out area saved."
+  not-flat: "<red>Both corners of the floor need to be at the same height."
+  too-big: "<red>That floor is <size> blocks, the limit is <limit>."
+  no-floor: "<red>Select the floor first with /blockwand."
+  has-containers: "<red>There are chests or signs in the floor. Remove them first."
+  spectate-saved: "<green>Knocked out players will go here."
+  joined: "<green>You joined. <gray><count> waiting."
+  already-in: "<red>You already joined."
+  left: "<gray>You left the event."
+  not-in: "<red>You are not in the event."
+  running: "<red>The event already started."
+  not-running: "<red>No event is running."
+  not-enough: "<red>You need at least <count> players."
+  added-all: "<green>Added <count> players."
+  stopped: "<red>The event was stopped."
+  stage-set: "<green>Difficulty: <stage>."
+  time-set: "<green>Time per round: <time>."
+  bad-number: "<red>Use a number from 0.5 to 60, or auto."
+  bad-stage: "<red>Stages: <list>, auto."
+  reloaded: "<green>Config reloaded."
+  no-permission: "<red>You can't do that."
+  help: "<gray>/blockevent join, leave"
+  help-host: "<gray>/blockevent start, stop, addall, stage, time, setspectate, status, reload<newline>/blockwand floor, /blockwand out"
+  status: "<gray>Round <white><round></white>, <white><alive></white> left, stage <white><stage></white>, <white><time>s</white>."
+  round-out: "<red><names> <gray>out. <white><alive></white> left."
+  round-out-many: "<red><count> players <gray>out. <white><alive></white> left."
+  replay: "<yellow>Nobody made it. Same players, one more round!"
+  winner: "<gold><bold><names></bold></gold> <yellow>won after <round> rounds!"
+  no-winner: "<gray>The event ended without a winner."
+  title-start: "<yellow><seconds>"
+  subtitle-start: "<gray>Get ready"
+  subtitle-round: "<gray>Round <round>"
+  title-out: "<red>You're out"
+  subtitle-out: "<gray>Round <round>"
+  title-win: "<gold><names>"
+  subtitle-win: "<yellow>won the event"
